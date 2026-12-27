@@ -30,4 +30,4 @@ Allow: /
 
 Sitemap: https://yongsan.hprinter.co.kr/sitemap.xml
 
-#DaumWebMasterTool:857b6e6f1d0266dd8ec2b62596562ecce862cc7fe4d267e4f00352369c5e60af:tFsbpNcZkEJRqRenoF3lVg==
+#DaumWebMasterTool:def3ee1e699898d49fee7f3398407098c31c376cc2a85346a632f3a40d55c240:tFsbpNcZkEJRqRenoF3lVg==
